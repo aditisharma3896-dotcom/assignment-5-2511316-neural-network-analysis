@@ -1,0 +1,4 @@
+Experiment,Layers,Activation,Learning Rate,Batch Size,Epochs,Test Accuracy,Test Loss
+Experiment 1,"[16, 8]",relu,0.001,32,30,0.9850000143051147,0.06323844939470291
+Experiment 2,"[32, 16]",relu,0.0005,16,40,0.9850000143051147,0.06365745514631271
+Experiment 3,"[64, 32]",tanh,0.001,32,50,0.9850000143051147,0.0691792219877243
